@@ -29,7 +29,7 @@ O projeto tem **duas visões**, apenas: **Kanban** e **Agenda** (roadmap).
 O estudo começou em **fevereiro de 2026** (ideias, idealização, conceituação e
 pesquisa do estado da arte). Todos os itens estão com **Status = Concluído**.
 
-| Item | Categoria | Início | Fim |
+| Item | Categoria | Start date | Target date |
 |---|---|---|---|
 | Ideação, idealização e conceituação do projeto | Fundamentação | 2026-02-01 | 2026-03-31 |
 | Pesquisa do estado da arte na literatura | Fundamentação | 2026-02-01 | 2026-07-31 |
@@ -59,7 +59,7 @@ pesquisa do estado da arte). Todos os itens estão com **Status = Concluído**.
 1. Abra o projeto: https://github.com/users/leticiamariasantos/projects/1
 2. Na visão **Agenda**, clique em **+ Add item**.
 3. Digite o título da etapa e pressione Enter (cria um rascunho).
-4. Abra o item e preencha **Start date**, **Fim**, **Status**, **Categoria** e **Prioridade**.
+4. Abra o item e preencha **Start date**, **Target date**, **Status**, **Categoria** e **Prioridade**.
 5. Alternativamente, crie uma issue no repositório e use
    **+ Add item → Add item from repository** para adicioná-la ao quadro.
 
