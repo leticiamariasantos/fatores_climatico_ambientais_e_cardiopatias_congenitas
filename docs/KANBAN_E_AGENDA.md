@@ -12,7 +12,7 @@ O projeto tem **duas visões**, apenas: **Kanban** e **Agenda** (roadmap).
 |---|---|
 | Projeto | **Organização das atividades da pesquisa** (vinculado a este repositório) |
 | Visão **Kanban** | Board agrupado por **Status** |
-| Visão **Agenda** | Roadmap do histórico (usa os campos **Início** e **Fim**) |
+| Visão **Agenda** | Roadmap do histórico (usa os campos **Start date** e **Target date**) |
 
 ### Campos
 
@@ -21,8 +21,8 @@ O projeto tem **duas visões**, apenas: **Kanban** e **Agenda** (roadmap).
 | **Status** | seleção única | Backlog · A fazer · Em andamento · Em revisão · Concluído · Bloqueado |
 | **Categoria** | seleção única | GRÁFICOS · ANÁLISE ESTATÍSTICA · DADOS OBSERVADOS · Fundamentação · Dados · Análises · Redação · Organização |
 | **Prioridade** | seleção única | Alta · Média · Baixa |
-| **Início** | data | — |
-| **Fim** | data | — |
+| **Start date** | data | — |
+| **Target date** | data | — |
 
 ## 2. Roadmap — o que já foi feito
 
@@ -59,15 +59,15 @@ pesquisa do estado da arte). Todos os itens estão com **Status = Concluído**.
 1. Abra o projeto: https://github.com/users/leticiamariasantos/projects/1
 2. Na visão **Agenda**, clique em **+ Add item**.
 3. Digite o título da etapa e pressione Enter (cria um rascunho).
-4. Abra o item e preencha **Início**, **Fim**, **Status**, **Categoria** e **Prioridade**.
+4. Abra o item e preencha **Start date**, **Fim**, **Status**, **Categoria** e **Prioridade**.
 5. Alternativamente, crie uma issue no repositório e use
    **+ Add item → Add item from repository** para adicioná-la ao quadro.
 
-> Dica: no roadmap, itens com **Início** e **Fim** viram barras na linha do tempo.
+> Dica: no roadmap, itens com **Start date** e **Target date** viram barras na linha do tempo.
 
 ## 4. Convenções
 
-- Uma etapa = um item com **Início** e **Fim**.
+- Uma etapa = um item com **Start date** e **Target date**.
 - Ao iniciar: **Status = Em andamento**.
 - Ao concluir: **Status = Concluído**.
 - Use **Categoria** para agrupar/filtrar por tipo de atividade.
