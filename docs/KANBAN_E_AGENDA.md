@@ -1,113 +1,68 @@
 # Kanban e agenda do projeto
 
-> Estrutura criada em 02/12/2026. As datas da agenda são **propostas** e podem
-> ser ajustadas nas próprias milestones do GitHub.
+> Atualizado em 02/12/2026. O quadro fica no GitHub Projects:
+> **Organização das atividades da pesquisa** →
+> https://github.com/users/leticiamariasantos/projects/1
 
-## 1. Como o trabalho está organizado
+## 1. Estrutura
 
-| Elemento no GitHub | Papel no projeto |
+| Elemento | Configuração |
 |---|---|
-| **Milestones** (M1–M5) | Fases da **agenda** (com prazo) |
-| **Issues** | **Cartões** do kanban (tarefas) |
-| **Labels** | Filtros: área, prioridade, tipo e status (fallback) |
-| **GitHub Project** | Quadro **Kanban** + visão **Agenda/Roadmap** |
+| Projeto | **Organização das atividades da pesquisa** (vinculado a este repositório) |
+| Visão **Kanban** | Board agrupado por **Status** |
+| Visão **Agenda** | Roadmap do histórico (usa os campos **Início** e **Fim**) |
+| Visão **Tabela** | Lista completa com todos os campos |
 
-### Colunas do kanban
+### Campos
 
-| Coluna | Label de fallback | Significado |
+| Campo | Tipo | Valores |
 |---|---|---|
-| Backlog | `status: backlog` | ideia ainda não priorizada |
-| A fazer | `status: a-fazer` | priorizada e pronta para começar |
-| Em andamento | `status: em-andamento` | em execução |
-| Em revisão | `status: em-revisao` | em revisão/orientação/pares |
-| Concluído | `status: concluido` (ou issue fechada) | concluído |
-| Bloqueado | `status: bloqueado` | depende de terceiros |
+| **Status** | seleção única | Backlog · A fazer · Em andamento · Em revisão · Concluído · Bloqueado |
+| **Categoria** | seleção única | GRÁFICOS · ANÁLISE ESTATÍSTICA · DADOS OBSERVADOS · Fundamentação · Dados · Análises · Redação · Organização |
+| **Prioridade** | seleção única | Alta · Média · Baixa |
+| **Início** | data | — |
+| **Fim** | data | — |
 
-## 2. Agenda (fases)
+## 2. Roadmap — o que já foi feito
 
-| Fase | Período proposto | Foco | Entrega |
+Todos os itens abaixo estão com **Status = Concluído** e datas preenchidas.
+
+| Item | Categoria | Início | Fim |
 |---|---|---|---|
-| **M1** · Fechamento da análise e reprodutibilidade | até 11/12/2026 | pipeline, tabelas/figuras, documentação | análise reproduzível |
-| **M2** · Redação e revisão do TCC | até 19/12/2026 | Introdução → Discussão, referências | texto revisado |
-| **M3** · Manuscrito pronto para a RESS | até 09/01/2027 | metadados, declarações, versão cega | pacote de submissão |
-| **M4** · Submissão e depósito (DOI) | até 23/01/2027 | limites editoriais, submissão, DOI | manuscrito submetido |
-| **M5** · Defesa e divulgação | até 27/02/2027 | TCC final, apresentação | defesa realizada |
+| Gráficos de tendência | GRÁFICOS | 2026-09-01 | 2026-09-08 |
+| Pré-projeto do TCC: tema, problema e objetivos | Fundamentação | 2026-08-01 | 2026-08-31 |
+| Revisão de literatura e fundamentação teórica | Fundamentação | 2026-08-01 | 2026-11-18 |
+| Estruturação do repositório e do pipeline reprodutível | Organização | 2026-08-31 | 2026-08-31 |
+| Extração dos dados de saúde (SINASC e SIH-RD, 2010–2024) | Dados | 2026-08-31 | 2026-11-16 |
+| Obtenção das exposições ambientais (INMET A607 e VIGIAR/MP2,5) | Dados | 2026-08-31 | 2026-11-16 |
+| Etapa 1: prevalências, razões de internação, tendência e sazonalidade (2010–2019) | Análises | 2026-11-16 | 2026-11-16 |
+| Etapa 1 replicada para 2020–2024 e panorama 2010–2024 | Análises | 2026-11-17 | 2026-11-17 |
+| Etapa 2: correlação de Spearman com pré-branqueamento e ajuste de Holm | Análises | 2026-11-18 | 2026-11-18 |
+| Etapa 3: modelos quasi-Poisson (IRR por IIQ) e discussão | Análises | 2026-11-18 | 2026-11-18 |
+| Análises de sensibilidade e robustez (Q20–Q28, splines, binomial negativa) | Análises | 2026-11-18 | 2026-11-18 |
+| Redação de Resultados e Discussão (2010–2024) | Redação | 2026-11-17 | 2026-11-18 |
+| Diagrama metodológico (fluxograma do estudo) | Redação | 2026-11-23 | 2026-11-23 |
+| Figuras finais: panorama anual e sazonalidade 2010–2024 | Redação | 2026-11-23 | 2026-11-24 |
+| Manuscrito para a RESS: objetivos, palavras-chave, siglas e formatação | Redação | 2026-12-01 | 2026-12-02 |
+| Organização do projeto no GitHub (kanban, roadmap e documentação) | Organização | 2026-12-02 | 2026-12-02 |
 
-Detalhamento por fase:
+## 3. Como adicionar as etapas futuras
 
-- **M1 — Fechamento da análise e reprodutibilidade**
-  - Reproduzir o pipeline ponta a ponta (`scripts/run_all.R`).
-  - Fechar tabelas e figuras (principais e suplementares).
-  - Documentar dicionário de dados, fontes e critérios de inclusão.
-- **M2 — Redação e revisão do TCC**
-  - Revisar Introdução e Métodos (STROBE/RECORD).
-  - Revisar Resultados e Discussão (limitações e falácia ecológica).
-  - Revisar referências (Vancouver) e conferir DOIs.
-- **M3 — Manuscrito pronto para a RESS**
-  - Preencher autoria (ORCID, afiliação, e-mail, CRediT).
-  - Confirmar financiamento, conflito de interesses e agradecimentos.
-  - Montar versão cega e documentos complementares.
-- **M4 — Submissão e depósito (DOI)**
-  - Depositar dados e código (SciELO Data/Zenodo) e obter DOI.
-  - Ajustar o manuscrito aos limites editoriais.
-  - Submeter e registrar o protocolo.
-- **M5 — Defesa e divulgação**
-  - Redigir a versão final do TCC conforme as normas institucionais.
-  - Preparar apresentação e roteiro da defesa.
-  - Divulgar os resultados após a defesa.
+1. Abra o projeto: https://github.com/users/leticiamariasantos/projects/1
+2. Na visão **Agenda**, clique em **+ Add item**.
+3. Digite o título da etapa e pressione Enter (cria um rascunho).
+4. Abra o item e preencha **Início**, **Fim**, **Status**, **Categoria** e **Prioridade**.
+5. Alternativamente, crie uma issue no repositório e use
+   **+ Add item → Add item from repository** para adicioná-la ao quadro.
 
-## 3. Criar o GitHub Project (quadro + agenda)
+> Dica: no roadmap, itens com **Início** e **Fim** viram barras na linha do tempo.
 
-> O GitHub Projects V2 exige que o token/`gh` tenha o escopo **`project`**.
+## 4. Convenções
 
-### Passo a passo (interface)
-
-1. No repositório, abra a aba **Projects** → **New project**.
-2. Escolha o template **Board** (kanban).
-3. Nome sugerido: `TCC · Cardiopatias congênitas, clima e qualidade do ar`.
-4. Em **…** → **Settings** → **Manage access** e confirme o acesso.
-5. Em **…** → **Settings** → **Link a repository** → selecione
-   `leticiamariasantos/fatores_climatico_ambientais_e_cardiopatias_congenitas`.
-6. Adicione os cartões: **+ Add item** → **Add item from repository** →
-   selecione as issues abertas.
-7. Em **Settings → Fields**, crie:
-   - **Status** (single select): `Backlog`, `A fazer`, `Em andamento`,
-     `Em revisão`, `Concluído`, `Bloqueado`.
-   - **Prioridade** (single select): `Alta`, `Média`, `Baixa`.
-   - **Área** (single select): `Dados`, `Análise`, `Manuscrito`,
-     `Submissão`, `Reprodutibilidade`, `Gestão`.
-   - **Data de início** (date) e **Data alvo** (date).
-8. Crie as visões:
-   - **Kanban** — Board, agrupar por **Status**.
-   - **Agenda** — Roadmap, usando **Data de início** e **Data alvo**
-     (agrupar por **Milestone**).
-   - **Por área** — Board/Table, agrupar por **Área**.
-   - **Prioridades** — Table, filtrar `Prioridade = Alta`.
-
-### Automação (opcional, com GitHub CLI)
-
-```bash
-gh auth refresh -s project
-
-# cria o projeto (anote o número retornado, ex.: 1)
-gh project create --owner leticiamariasantos \
-  --title "TCC · Cardiopatias congênitas, clima e qualidade do ar"
-
-# vincula ao repositório
-gh project link 1 --owner leticiamariasantos \
-  --repo leticiamariasantos/fatores_climatico_ambientais_e_cardiopatias_congenitas
-
-# adiciona uma issue ao projeto
-gh project item-add 1 --owner leticiamariasantos \
-  --url https://github.com/leticiamariasantos/fatores_climatico_ambientais_e_cardiopatias_congenitas/issues/2
-```
-
-## 4. Convenções de uso
-
-- **Uma issue = uma tarefa verificável**, com critérios de aceite no corpo.
-- Ao iniciar: mover para **Em andamento** e aplicar `status: em-andamento`.
-- Ao concluir: fechar a issue (ela vai para **Concluído**).
-- Revisar a agenda **semanalmente** e ajustar as datas das milestones.
-- Os labels `status:` são um **fallback** até o Project estar configurado;
-  depois disso, o campo **Status** do Project passa a ser a fonte da verdade.
-- Priorizar sempre o que está em **M1** e **M2** antes de avançar para M3–M5.
+- Uma etapa = um item com **Início** e **Fim**.
+- Ao iniciar: **Status = Em andamento**.
+- Ao concluir: **Status = Concluído**.
+- Use **Categoria** para agrupar/filtrar por tipo de atividade.
+- O histórico não deve ser alterado; novas etapas entram como itens novos.
+- Os labels `area:`, `prioridade:` e `status:` servem para issues do repositório;
+  no Project, os campos equivalentes são **Categoria**, **Prioridade** e **Status**.
