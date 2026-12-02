@@ -27,8 +27,7 @@ O projeto tem **duas visões**, apenas: **Kanban** e **Agenda** (roadmap).
 ## 2. Roadmap — o que já foi feito
 
 O estudo começou em **fevereiro de 2026** (ideias, idealização, conceituação e
-pesquisa do estado da arte). Todos os itens abaixo estão com
-**Status = Concluído** e datas preenchidas.
+pesquisa do estado da arte). Todos os itens estão com **Status = Concluído**.
 
 | Item | Categoria | Início | Fim |
 |---|---|---|---|
@@ -36,20 +35,24 @@ pesquisa do estado da arte). Todos os itens abaixo estão com
 | Pesquisa do estado da arte na literatura | Fundamentação | 2026-02-01 | 2026-07-31 |
 | Pré-projeto do TCC: tema, problema e objetivos | Fundamentação | 2026-08-01 | 2026-08-31 |
 | Revisão de literatura e fundamentação teórica | Fundamentação | 2026-08-01 | 2026-11-18 |
-| Gráficos de tendência | GRÁFICOS | 2026-09-01 | 2026-09-08 |
 | Estruturação do repositório e do pipeline reprodutível | Organização | 2026-08-31 | 2026-08-31 |
 | Extração dos dados de saúde (SINASC e SIH-RD, 2010–2024) | Dados | 2026-08-31 | 2026-11-16 |
 | Obtenção das exposições ambientais (INMET A607 e VIGIAR/MP2,5) | Dados | 2026-08-31 | 2026-11-16 |
+| Gráficos de tendência | GRÁFICOS | 2026-09-01 | 2026-09-08 |
+| Limpeza, padronização e critérios de caso (CID-10 Q20–Q26/Q20–Q28) | Dados | 2026-11-16 | 2026-11-16 |
+| Auditoria dos microdados (variáveis sensíveis, SHA-256 e trilha de auditoria) | Dados | 2026-11-16 | 2026-11-17 |
 | Etapa 1: prevalências, razões de internação, tendência e sazonalidade (2010–2019) | Análises | 2026-11-16 | 2026-11-16 |
 | Etapa 1 replicada para 2020–2024 e panorama 2010–2024 | Análises | 2026-11-17 | 2026-11-17 |
+| Dicionário de dados e documentação das fontes | Dados | 2026-11-17 | 2026-11-17 |
+| Redação de Resultados e Discussão (2010–2024) | Redação | 2026-11-17 | 2026-11-18 |
 | Etapa 2: correlação de Spearman com pré-branqueamento e ajuste de Holm | Análises | 2026-11-18 | 2026-11-18 |
 | Etapa 3: modelos quasi-Poisson (IRR por IIQ) e discussão | Análises | 2026-11-18 | 2026-11-18 |
+| Validação do modelo (colinearidade/VIF e autocorrelação residual) | Análises | 2026-11-18 | 2026-11-18 |
 | Análises de sensibilidade e robustez (Q20–Q28, splines, binomial negativa) | Análises | 2026-11-18 | 2026-11-18 |
-| Redação de Resultados e Discussão (2010–2024) | Redação | 2026-11-17 | 2026-11-18 |
+| Auditoria de consistência dos resultados (texto × tabelas × figuras) | Análises | 2026-11-18 | 2026-11-19 |
+| Auditoria científica e revisão metodológica (pares e orientação) | Organização | 2026-11-19 | 2026-11-20 |
 | Diagrama metodológico (fluxograma do estudo) | Redação | 2026-11-23 | 2026-11-23 |
 | Figuras finais: panorama anual e sazonalidade 2010–2024 | Redação | 2026-11-23 | 2026-11-24 |
-| Manuscrito para a RESS: objetivos, palavras-chave, siglas e formatação | Redação | 2026-12-01 | 2026-12-02 |
-| Organização do projeto no GitHub (kanban, roadmap e documentação) | Organização | 2026-12-02 | 2026-12-02 |
 
 ## 3. Como adicionar as etapas futuras
 
@@ -69,5 +72,3 @@ pesquisa do estado da arte). Todos os itens abaixo estão com
 - Ao concluir: **Status = Concluído**.
 - Use **Categoria** para agrupar/filtrar por tipo de atividade.
 - O histórico não deve ser alterado; novas etapas entram como itens novos.
-- Os labels `area:`, `prioridade:` e `status:` servem para issues do repositório;
-  no Project, os campos equivalentes são **Categoria**, **Prioridade** e **Status**.
