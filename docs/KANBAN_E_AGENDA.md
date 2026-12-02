@@ -6,12 +6,13 @@
 
 ## 1. Estrutura
 
+O projeto tem **duas visões**, apenas: **Kanban** e **Agenda** (roadmap).
+
 | Elemento | Configuração |
 |---|---|
 | Projeto | **Organização das atividades da pesquisa** (vinculado a este repositório) |
 | Visão **Kanban** | Board agrupado por **Status** |
 | Visão **Agenda** | Roadmap do histórico (usa os campos **Início** e **Fim**) |
-| Visão **Tabela** | Lista completa com todos os campos |
 
 ### Campos
 
@@ -25,13 +26,17 @@
 
 ## 2. Roadmap — o que já foi feito
 
-Todos os itens abaixo estão com **Status = Concluído** e datas preenchidas.
+O estudo começou em **fevereiro de 2026** (ideias, idealização, conceituação e
+pesquisa do estado da arte). Todos os itens abaixo estão com
+**Status = Concluído** e datas preenchidas.
 
 | Item | Categoria | Início | Fim |
 |---|---|---|---|
-| Gráficos de tendência | GRÁFICOS | 2026-09-01 | 2026-09-08 |
+| Ideação, idealização e conceituação do projeto | Fundamentação | 2026-02-01 | 2026-03-31 |
+| Pesquisa do estado da arte na literatura | Fundamentação | 2026-02-01 | 2026-07-31 |
 | Pré-projeto do TCC: tema, problema e objetivos | Fundamentação | 2026-08-01 | 2026-08-31 |
 | Revisão de literatura e fundamentação teórica | Fundamentação | 2026-08-01 | 2026-11-18 |
+| Gráficos de tendência | GRÁFICOS | 2026-09-01 | 2026-09-08 |
 | Estruturação do repositório e do pipeline reprodutível | Organização | 2026-08-31 | 2026-08-31 |
 | Extração dos dados de saúde (SINASC e SIH-RD, 2010–2024) | Dados | 2026-08-31 | 2026-11-16 |
 | Obtenção das exposições ambientais (INMET A607 e VIGIAR/MP2,5) | Dados | 2026-08-31 | 2026-11-16 |
